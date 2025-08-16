@@ -16,7 +16,7 @@
 #### **하단의 번호를 누르면 자동으로 해당 WIKI 페이지로 넘어갑니다**
 
 #### **목차**
-1. 프로젝트 구성
+1. [프로젝트 구성](https://github.com/jhparktime/OpenSign/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1)
 2. 실시간 지화 예측 모델
 3. 실시간 수화 예측 모델
 4. OpenSign Web 사용방법
