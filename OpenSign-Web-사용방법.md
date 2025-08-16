@@ -50,8 +50,6 @@ cd OpenSign_quiz\backend
 2. 서버 실행 (프로젝트 구조에 따라 둘 중 하나)
 ```text
 uvicorn main:app --reload
-# 또는
-uvicorn sign_quiz_backend:app --reload
 ```
 
 3. 프런트 열기
